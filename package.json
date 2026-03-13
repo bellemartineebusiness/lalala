@@ -1,0 +1,12 @@
+{
+  "name": "lalala",
+  "version": "1.0.0",
+  "description": "A short, nice website built with TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
